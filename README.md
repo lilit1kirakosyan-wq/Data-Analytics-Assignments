@@ -40,4 +40,6 @@ This section will be updated as new assignments and projects are completed.
 
 ---
 
-*This repository is continuously updated as I progress in my data analytics studies.*
+*This repository is continuously updated as I progress in my data analytics studies.
+## Projects
+*
