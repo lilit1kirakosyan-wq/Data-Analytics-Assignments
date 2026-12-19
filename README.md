@@ -1,14 +1,12 @@
-# Data-Analytics-Assignments
-A collection of my data analytics assignments and practical projects.
 # Data Analytics Assignments
 
 Welcome to my Data Analytics repository!
 
-This repository contains my practical assignments, exercises, and projects completed during my data analytics studies.
+This repository contains my academic assignments, practical exercises, and projects completed during my data analytics studies.
 
-## About This Repository
+## About Me
 
-The purpose of this repository is to organize and present my learning progress and practical experience with different data analytics tools.
+I am developing my skills in data analytics through practical assignments and independent projects.
 
 ## Tools & Technologies
 
@@ -22,20 +20,24 @@ The purpose of this repository is to organize and present my learning progress a
 
 | Folder | Description |
 |---|---|
-| Excel | Excel assignments and exercises |
+| Excel | Data cleaning, organization, and spreadsheet exercises |
 | SQL | SQL queries and database exercises |
-| Power-BI | Reports and interactive dashboards |
-| Looker-Studio | Data visualization projects |
-| HTML-CSS | Web development exercises and projects |
+| Power-BI | Data analysis and interactive dashboards |
+| Looker-Studio | Data visualization and reporting projects |
+| HTML-CSS | Web development exercises |
 
-## Learning Goals
+## Objectives
 
-- Develop data analysis skills.
-- Practice data cleaning and organization.
-- Work with databases and SQL queries.
-- Create interactive dashboards.
-- Improve data visualization and reporting skills.
+- Develop analytical and technical skills.
+- Practice working with structured data.
+- Learn database querying and data manipulation.
+- Create interactive and informative dashboards.
+- Present analytical results effectively.
+
+## Projects
+
+This section will be updated as new assignments and projects are completed.
 
 ---
 
-This repository is continuously updated as I complete new assignments and projects.
+*This repository is continuously updated as I progress in my data analytics studies.*
